@@ -95,6 +95,26 @@ Instead of only building cloud projects, I intentionally broke a working AWS set
 - AWS Management Console
 - GitHub
 
+  
+## Screenshots
+
+### DNS Misconfiguration (404 Error)
+![DNS Error](./dns-error.png)
+
+### Access Denied (403 Error)
+![403 Error](./access-denied-403.png)
+
+### Cloudflare DNS Configuration
+![Cloudflare DNS](./cloudflare-dns.png)
+
+### CloudFront Cache Invalidation
+![Invalidation](./cloudfront-invalidation.png)
+
+### Website Working After Fix
+![Working Site](./site-working.png)
+
+
+
 ## Author
 
 **Naomi Ansah**  
